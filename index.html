@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2048 GoGo — Privacy & Support</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #131c31;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --cta: #f97316;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 560px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    h1 {
+      margin: 14px 0 8px;
+      font-size: 28px;
+      font-weight: 800;
+    }
+    p {
+      margin: 0 0 24px;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    .links {
+      display: grid;
+      gap: 12px;
+    }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 15px;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    a.btn.primary {
+      background: linear-gradient(180deg, #38bdf8, #0284c7);
+      border: none;
+    }
+    a.btn:hover { transform: translateY(-1px); background: rgba(255, 255, 255, 0.14); }
+    a.btn.primary:hover { background: linear-gradient(180deg, #7dd3fc, #0369a1); }
+    footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">2048 GOGO · iOS</span>
+    <h1>2048冲冲冲：3D方块跑酷</h1>
+    <p>3D Cube Runner &amp; Merge Arcade · Official Privacy Policy &amp; Player Support</p>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">隐私政策 / Privacy Policy</a>
+      <a class="btn" href="./support.html">技术支持 / Support</a>
+    </div>
+    <footer>&copy; 2026 Hileel · com.hileel.GoGo2048</footer>
+  </main>
+</body>
+</html>
